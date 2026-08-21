@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Checklist 2.0</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sortablejs@latest/Sortable.min.js"></script>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div id="app"></div>
+    <div id="modal-container"></div>
+    <div id="floating-menus-container"></div>
+    
+    <button id="floating-help-btn" class="floating-help-btn" title="Ajuda e comandos (ESC)">?</button>
+    <button id="add-note-btn" class="add-note-btn" title="Adicionar Nota Rápida">📝<span id="note-count-badge" class="note-count-badge" hidden>0</span></button>
+
+    <!-- Scripts carregados em ordem estrita de dependência -->
+    <script src="./js/state.js"></script>
+    <script src="./js/core.js"></script>
+    <script src="./js/storage.js"></script>
+    <script src="./js/taskManager.js"></script>
+    <script src="./js/recurrence.js"></script>
+    <script src="./js/taskLogic.js"></script>
+    <script src="./js/backup.js"></script>
+    <script src="./js/dragdrop.js"></script>
+    <script src="./js/modal.js"></script>
+    <script src="./js/menu.js"></script>
+    <script src="./js/profile.js"></script>
+    <script src="./js/alert.js"></script>
+    <script src="./js/shortcuts.js"></script>
+    <script src="./js/notes.js"></script>
+    <script src="./js/description.js"></script>
+    <script src="./js/features.js"></script>
+    <script src="./js/renderer.js"></script>
+    <script src="./js/main.js"></script>
+</body>
+</html>
